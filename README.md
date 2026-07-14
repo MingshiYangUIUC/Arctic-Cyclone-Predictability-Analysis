@@ -1,6 +1,6 @@
 # Arctic Cyclone Predictability Analysis
 
-This repository contains analysis scripts used for the study *Mechanism-Dependent Predictability of Arctic Cyclones in Physics-Based and Machine Learning Forecasts*. The scripts conduct cyclone tracking, track filtering, composite analysis, and figure plotting using derived cyclone-track and composite datasets.
+This repository contains analysis scripts used for the study **Mechanism-Dependent Predictability of Arctic Cyclones in Physics-Based and Machine Learning Forecasts** by Yang et al. The manuscript was submitted to Monthly Weather Review in 2026 and is currently under review.
 
 ## Repository Contents
 
@@ -18,7 +18,7 @@ Large supporting datasets are provided through Google Drive: https://drive.googl
 - Cyclone-centered composite datasets, including SLP and 925-hPa variables
 - Coarsened ensemble-mean SLP forecasts used for the overall comparison in the supplemental figure 1
 
-## Code and Data for Model Running
+## Notes for Model Runs
 
 This repository is intended to document and reproduce the analysis workflow used in the manuscript. It includes processed cyclone-track and composite datasets needed to reproduce the manuscript figures, together with scripts documenting the tracking, track-filtering, composite-analysis, and plotting workflows.
 
@@ -30,7 +30,9 @@ For machine-learning model forecasts, this study directly uses established publi
 - NeuralGCM: https://neuralgcm.readthedocs.io/en/latest/inference_demo.html
 - AIFS: https://huggingface.co/ecmwf/aifs-ens-1.0/blob/main/run_AIFS_ENS_v1.ipynb
 
-IFS forecast data and ERA5 reanalysis are listed in the manuscript Data Availability Statement and were downloaded directly from online archives.
+ERA5 reanalysis data are available from the NCAR CISL Research Data Archive (RDA): https://gdex.ucar.edu/
+
+IFS ensemble forecast data are accessible through the THORPEX Interactive Grand Global Ensemble archive (TIGGE): https://apps.ecmwf.int/datasets/data/tigge/
 
 Full raw model-output files are not archived in this repository because only a limited subset of variables and time steps was used in the analysis, and the complete output files are extremely large. To run the forecast models, users should consult the sample code and documentation from each model developer. Users may also need to resolve file paths, environment settings, dependency installation, and input/output configurations for their own computing systems.
 
