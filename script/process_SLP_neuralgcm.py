@@ -1,3 +1,9 @@
+'''
+Mean sea level pressure calculator
+Author: Yang et al.
+Description: calculate MSLP using NeuralGCM forecast output
+'''
+
 import os
 import xarray as xr
 import numpy as np

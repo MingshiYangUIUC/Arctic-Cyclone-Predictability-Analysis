@@ -1,3 +1,9 @@
+'''
+925 hPa storm-centered composite generator
+Author: Yang et al.
+Description: Generate storm-centered composite fields for all cyclone tracks from models.
+'''
+
 import sys
 import xarray as xr
 import netCDF4

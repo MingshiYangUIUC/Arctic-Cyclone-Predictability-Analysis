@@ -1,7 +1,11 @@
-# This is single object serial cyclone tracker developed following Dr. Alex Crawford's tracking description
-# Does not guarantee exact match.
-# Can select to coarsen input field to NeuralGCM's 1.4 degree resolution before tracking.
-# Can apply different parameters during tracking for finding ideal parameter used in 12-hourly tracking.
+'''
+Single-Object Serial Cyclone Tracker
+Author: Yang et al.
+Description: 
+- This script implements a single-object serial cyclone tracker following the tracking description of Dr. Alex Crawford. 
+- Exact agreement with the original tracker is not guaranteed. 
+- The script can optionally coarsen input fields to the 1.4° resolution used by NeuralGCM before tracking and supports testing different tracking parameters to identify suitable settings for 12-hourly tracking.
+'''
 
 print("Loading modules.",flush=True)
 import glob
